@@ -1,8 +1,10 @@
 # Hot Babe — Plasma 6 Widget
+![hot-babe icon](https://raw.githubusercontent.com/mdomlop/plasma-hotbabe/master/hot-babe.png "Hotbabe icon")
 
-KDE Plasma 6 port of the classic *hot-babe*: displays an image that smoothly
-transitions as the **CPU temperature** rises. It works just like any standard
-Plasma widget and can be placed on the **panel** or the **desktop**.
+KDE Plasma 6 port of the classic [*hot-babe*](https://sourceforge.net/projects/hotbabe/): 
+displays an image that smoothly transitions as the **CPU temperature** rises. It
+works just like any standard Plasma widget and can be placed on the **panel** 
+or the **desktop**.
 
 ## Installation
 
