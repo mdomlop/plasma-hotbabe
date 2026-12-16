@@ -1,0 +1,17 @@
+{
+    "KPlugin": {
+        "Id": "org.hotbabe.widget",
+        "Name": "Hot Babe",
+        "Description": "Shows a picture that changes as your CPU temperature rises",
+        "Description[es]": "Muestra una imagen que va cambiando según sube la temperatura de la CPU",
+        "Icon": "temperature-normal",
+        "Category": "System Information",
+        "Authors": [
+            { "Name": "Hot Babe contributors", "Email": "" }
+        ],
+        "License": "Artistic-1.0",
+        "Version": "1.0.0"
+    },
+    "KPackageStructure": "Plasma/Applet",
+    "X-Plasma-API-Minimum-Version": "6.0"
+}

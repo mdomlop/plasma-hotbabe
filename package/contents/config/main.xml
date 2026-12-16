@@ -1,0 +1,40 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<kcfg xmlns="http://www.kde.org/standards/kcfg/1.0"
+      xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance"
+      xsi:schemaLocation="http://www.kde.org/standards/kcfg/1.0 http://www.kde.org/standards/kcfg/1.0/kcfg.xsd">
+  <kcfgfile name=""/>
+  <group name="General">
+    <entry name="theme" type="String">
+      <label>Image theme</label>
+      <default>default</default>
+    </entry>
+    <entry name="minTemp" type="Int">
+      <label>Temperature (°C) at which the first image is shown</label>
+      <default>40</default>
+      <min>0</min>
+      <max>150</max>
+    </entry>
+    <entry name="maxTemp" type="Int">
+      <label>Temperature (°C) at which the last image is shown</label>
+      <default>85</default>
+      <min>1</min>
+      <max>150</max>
+    </entry>
+    <entry name="updateInterval" type="Int">
+      <label>Seconds between temperature readings</label>
+      <default>2</default>
+      <min>1</min>
+      <max>60</max>
+    </entry>
+    <entry name="opacityPercent" type="Int">
+      <label>Image opacity (%)</label>
+      <default>100</default>
+      <min>10</min>
+      <max>100</max>
+    </entry>
+    <entry name="showTemperature" type="Bool">
+      <label>Show the temperature over the image</label>
+      <default>false</default>
+    </entry>
+  </group>
+</kcfg>

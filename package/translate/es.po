@@ -1,0 +1,74 @@
+# Spanish translations for Hot Babe (Plasma widget).
+msgid ""
+msgstr ""
+"Project-Id-Version: org.hotbabe.widget\n"
+"Language: es\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"Plural-Forms: nplurals=2; plural=(n != 1);\n"
+
+#: ../contents/config/config.qml
+msgid "General"
+msgstr "General"
+
+#: ../contents/ui/main.qml
+msgid "CPU temperature"
+msgstr "Temperatura de la CPU"
+
+#: ../contents/ui/main.qml
+msgid "Temperature unavailable"
+msgstr "Temperatura no disponible"
+
+#: ../contents/ui/configGeneral.qml
+msgid "Theme:"
+msgstr "Tema:"
+
+#: ../contents/ui/configGeneral.qml
+msgid "Open themes folder"
+msgstr "Abrir carpeta de temas"
+
+#: ../contents/ui/configGeneral.qml
+msgid ""
+"To add a theme, create a folder with your images inside the themes folder. "
+"The images go from the coolest (first) to the hottest (last), in alphabetical "
+"order or in the order given by an optional \"descr\" file."
+msgstr ""
+"Para añadir un tema, crea una carpeta con tus imágenes dentro de la carpeta "
+"de temas. Las imágenes van de la más fría (primera) a la más caliente "
+"(última), por orden alfabético o en el orden que indique un fichero "
+"\"descr\" opcional."
+
+#: ../contents/ui/configGeneral.qml
+msgid "First image at:"
+msgstr "Primera imagen a:"
+
+#: ../contents/ui/configGeneral.qml
+msgid "Last image at:"
+msgstr "Última imagen a:"
+
+#: ../contents/ui/configGeneral.qml
+msgid "Opacity:"
+msgstr "Opacidad:"
+
+#: ../contents/ui/configGeneral.qml
+msgid "Update every:"
+msgstr "Actualizar cada:"
+
+#: ../contents/ui/configGeneral.qml
+msgid "%1 second"
+msgid_plural "%1 seconds"
+msgstr[0] "%1 segundo"
+msgstr[1] "%1 segundos"
+
+#: ../contents/ui/configGeneral.qml
+msgid "Show:"
+msgstr "Mostrar:"
+
+#: ../contents/ui/configGeneral.qml
+msgid "Temperature over the image"
+msgstr "Temperatura sobre la imagen"
+
+#: ../contents/ui/configGeneral.qml
+msgid "Preview:"
+msgstr "Vista previa:"
