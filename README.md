@@ -1,10 +1,16 @@
 # Hot Babe — Plasma 6 Widget
-![hot-babe icon](https://raw.githubusercontent.com/mdomlop/plasma-hotbabe/master/hot-babe.png "Hotbabe icon")
+![Hot-babe icon](https://raw.githubusercontent.com/mdomlop/plasma-hotbabe/master/package/contents/hotbabe.png "Hotbabe icon")
+
+Hot-babe is a small graphical utility which displays the system activity in a very special way.
 
 KDE Plasma 6 port of the classic [*hot-babe*](https://sourceforge.net/projects/hotbabe/): 
 displays an image that smoothly transitions as the **CPU temperature** rises. It
 works just like any standard Plasma widget and can be placed on the **panel** 
 or the **desktop**.
+
+* [Original version](https://sourceforge.net/projects/hotbabe/)
+
+* [Original homepage (down)](http://dindinx.net/hotbabe)
 
 ## Installation
 
@@ -106,6 +112,15 @@ package/
 
 ## License
 
-Artistic License (see `LICENSE`), same as the original *hot-babe*:
+The new code is under GPL3. (see `LICENSE`).
+
+* package/contents/hotbabe.png: The "Artistic License"
+* package/contents/themes/default/1.png: The "Artistic License"
+* package/contents/themes/default/2.png: The "Artistic License"
+* package/contents/themes/default/3.png: The "Artistic License"
+* package/contents/themes/default/4.png: The "Artistic License"
+
+
+Artistic License (see `LICENSE.original`), same as the original *hot-babe*:
 © 2002-2004 David Odin and Cyprien Laplace; artwork © 2002-2004 Bruno Bellamy
 (see `copyright` and `CONTRIBUTORS`).

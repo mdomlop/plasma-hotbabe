@@ -4,7 +4,7 @@
         "Name": "Hot Babe",
         "Description": "Shows a picture that changes as your CPU temperature rises",
         "Description[es]": "Muestra una imagen que va cambiando según sube la temperatura de la CPU",
-        "Icon": "temperature-normal",
+        "Icon": "/hotbabe.png",
         "Category": "System Information",
         "Authors": [
             { "Name": "Hot Babe contributors", "Email": "" }
