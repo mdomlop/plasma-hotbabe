@@ -124,3 +124,7 @@ The new code is under GPL3. (see `LICENSE`).
 Artistic License (see `LICENSE.original`), same as the original *hot-babe*:
 © 2002-2004 David Odin and Cyprien Laplace; artwork © 2002-2004 Bruno Bellamy
 (see `copyright` and `CONTRIBUTORS`).
+
+## Read more
+
+* [Debian problem](https://lwn.net/Articles/113644/)
